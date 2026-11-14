@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>PO Strategy Scanner</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="header">
+    <div class="title">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="#38bdf8"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+      PO Strategy Scanner
+    </div>
+    <span class="badge-otc">24/7 OTC Active</span>
+  </div>
+
+  <div class="strategy-summary">
+    <div class="strategy-badge">Stanley's Ichimoku (5,10,20) + ADX (7)</div>
+    <div class="golden-rule">Rule 1: Inside Cloud = <strong>NO TRADE (Chop Filter)</strong></div>
+  </div>
+
+  <!-- Big Feature: Separate Link Dashboard -->
+  <button class="btn-terminal" id="btn-open-terminal">
+    🖥️ Open Standalone Strategy Terminal (Separate Link)
+  </button>
+
+  <!-- Automation Controls -->
+  <div class="automation-box">
+    <button class="btn-action-primary" id="btn-auto-indicators">
+      ⚡ Auto-Setup Chart & Indicators
+    </button>
+    <div id="popup-auto-status" class="status-msg"></div>
+
+    <div class="dual-btn-row">
+      <button class="btn-action-secondary" id="btn-open-tabs">
+        🚀 Open Top 4 OTC Tabs
+      </button>
+      <button class="btn-action-secondary" id="btn-force-hud">
+        📌 Show / Inject HUD
+      </button>
+    </div>
+  </div>
+
+  <!-- Active Tab Status -->
+  <div class="section-title">Active Chart Signal</div>
+  <div class="active-card" id="active-card">
+    <div class="active-row">
+      <span class="active-sym" id="active-symbol">Connecting...</span>
+      <span class="active-signal pill-WAIT" id="active-signal">MONITORING</span>
+    </div>
+    <div class="active-reason" id="active-reason">Awaiting 1M candle confirmation...</div>
+  </div>
+
+  <!-- Live OTC Setups -->
+  <div class="section-title">Top High-Payout OTC Setups</div>
+  <div class="scanner-list" id="scanner-list">
+    <div class="empty-state">Connecting to Pocket Option live feed...</div>
+  </div>
+
+  <!-- Footer Actions -->
+  <div class="footer">
+    <button class="btn-primary" id="btn-open-po">Launch Pocket Option</button>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
