@@ -1,4 +1,7 @@
-import ast, pathlib, re
+import ast
+import pathlib
+import re
+
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 SKIP = {"node_modules", ".venv", "venv", "__pycache__", ".git", "dist", ".next", "logs"}
 def texts(suffixes):
